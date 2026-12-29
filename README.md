@@ -1,8 +1,5 @@
 # 🎓 VAHA MÜHENDİSLİĞİ MÜFREDATI
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 > **Kurak Topraklarda Yaşamın İnşası: Kapsamlı Ekolojik Restorasyon ve Tasarım Eğitimi**
 
 ![Vaha Mühendisliği Banner](https://images.unsplash.com/photo-1508233620467-f79f1e317a05?auto=format&fit=crop&q=80&w=2070)
